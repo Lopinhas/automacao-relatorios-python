@@ -1,0 +1,8 @@
+produto,sku,quantidade_vendida,preco_unitario,estoque_atual,estoque_minimo
+Parafuso sextavado,PAR-001,320,0.85,100,20
+Porca M8,POR-002,210,0.40,8,30
+Arruela lisa,ARR-003,540,0.15,500,50
+Luva de proteção,LUV-004,45,18.90,12,15
+Fita isolante,FIT-005,78,6.50,60,20
+Parafuso sextavado,PAR-001,80,0.85,20,20
+Óculos de segurança,OCU-006,30,12.00,25,10
